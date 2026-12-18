@@ -9,6 +9,8 @@ I architect high-reliability backend systems and production-safe AI agent infras
 | Project | Architecture & Stack | Production Engineering Highlights |
 |---|---|---|
 | [**production-mcp-ops-server**](https://github.com/alabahri/production-mcp-ops-server) | `TypeScript` · `Node 24` · `MCP SDK` · `SQLite WAL` · `Vitest` · `Docker` | Enterprise MCP gateway (`617.8 ops/sec`) featuring RBAC, two-phase HITL approvals bound to canonical arg hashes, SQL/SSRF guards, PII redaction, Prometheus metrics, and an HMAC hash-chained audit ledger. |
+| [**agentic-rag-eval-platform**](https://github.com/alabahri/agentic-rag-eval-platform) | `Python 3.12` · `FastAPI` · `pgvector` · `BM25 + RRF` · `pytest` · `Docker` | Grounded hybrid RAG & automated CI eval platform (`53.8 queries/sec`, `18.37ms p50`) combining Okapi BM25 + 256d dense RRF, tenant-isolated semantic caching, `insufficient_evidence` refusal guards, and a 12-case eval gate (`1.0000` Recall@5, Precision, Faithfulness). |
+| [**durable-webhook-orchestrator**](https://github.com/alabahri/durable-webhook-orchestrator) | `Go 1.23` · `Stdlib` · `PostgreSQL SKIP LOCKED` · `HMAC-SHA256` · `Docker` | Zero-dependency Go outbox & bounded webhook worker pool (`1,902 ns/op` outbox claim, `62.17 ns/op` 0-alloc per-host token bucket) with `net/netip` SSRF blocking, jittered backoff, DLQ replay, and Prometheus `/metrics`. |
 | [**multi-agent-workflow-runtime**](https://github.com/alabahri/multi-agent-workflow-runtime) | `TypeScript` · `Node 24` · `SQLite WAL` · `W3C Traces` · `Vitest` | Durable DAG multi-agent runtime (`37.9 runs/sec`, `189.4 steps/sec`) with Kahn cycle checks, crash-safe step checkpointing (`resumeRun`), USD/token kill switches, 3-state circuit breakers, and DLQ routing. |
 | [**usage-billing-metering-engine**](https://github.com/alabahri/usage-billing-metering-engine) | `TypeScript` · `Node 24` · `Double-Entry WAL` · `BigInt` · `Vitest` | Fintech usage metering ledger (`602.3 tx/sec`) with integer micro-USD tier math, zero-sum double-entry journals, 20-way overdraft serialization, immutable reversals, and HMAC webhook verification. |
 | [**dipkop-wfc-platform**](https://github.com/alabahri/dipkop-wfc-platform) ([Live Demo](https://dipkop-wfc-platform.vercel.app/)) | `Next.js 15` · `TypeScript` · `PostgreSQL / Supabase` · `SSE` · `Docker` | Unified real-time architectural floor-plan availability system + zero-signup voucher-gated multi-model AI portal with backend spend caps, rate throttling, and automated session privacy purge. |
@@ -33,6 +35,7 @@ I architect high-reliability backend systems and production-safe AI agent infras
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js_24-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go_1.23-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
